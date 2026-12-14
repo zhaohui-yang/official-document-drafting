@@ -17,6 +17,8 @@
 | **内网离线**（本地 WebUI / Qwen / AnythingLLM） | 同一批 `prompt.md`，但素材要你自己准备好一起喂；有 Python 还能用 `build.py` 按素材现拼 | [二 ·（三）](#usage) |
 
 > **现成提示词直达**：[报告](./dist/offline/default/doc-types/report-%E6%8A%A5%E5%91%8A/prompt.md) ／ [通知](./dist/offline/default/doc-types/notice-%E9%80%9A%E7%9F%A5/prompt.md) ／ [请示](./dist/offline/default/doc-types/request-%E8%AF%B7%E7%A4%BA/prompt.md) ／ [纪要](./dist/offline/default/doc-types/minutes-%E7%BA%AA%E8%A6%81/prompt.md)（[全部文种](./dist/offline/default/doc-types/)）；想先看完整效果就翻 [样例/](./样例)。成稿要 Word 时见 [五、Word 导出与版式](#word-export)。
+>
+> **浏览器直接运行**：办公电脑不便安装本地工具时，也可[在浏览器中直接运行本 Skill（选文种、结构校验与导出）](https://socialistic.ai/zh/skill/official-document-drafting-da1127?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)。
 
 ### 这个仓库里，哪些文件夹是给你用的？
 
